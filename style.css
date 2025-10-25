@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+/* กล่องรวม */
+.resume-container {
+  display: flex;
+  max-width: 800px;
+  width: 100%;
+  background: #fff;
+  box-shadow: 0 4px 100px rgba(0,0,0,0.1);
+  border-radius: 12px;
+  overflow: hidden;
+  flex-wrap: wrap;
+}
+
+/* ด้านซ้าย */
+.left-section {
+  width: 100%;
+  background: linear-gradient(135deg, #a6f0b9, #007bff);
+  color: #070505;
+  padding: 30px;
+  
+}
+
+.profile {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.profile img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+}
+
+.profile .name {
+  font-size: 20px;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.profile .position {
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.section {
+margin: auto;
+}
+
+.section .title {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  border-bottom: 1px solid rgba(255,255,255,0.5);
+  padding-bottom: 5px;
+}
+
+.section .text {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+/* ด้านขวา */
+.right-section {
+  width: 65%;
+  padding: 30px;
+}
+
+.main-title {
+  font-size: 28px;
+  color: #333;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.right-section .section .title {
+  display: inline-block;       
+  font-size: 16px;
+  color: #007bff;
+  background-color: #e6f0ff;  
+  padding: 6px 12px;             
+  border-radius: 20px;          
+  margin-bottom: 10px;
+  font-weight: bold;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+}
+
+.right-section .section .text {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.job {
+  margin-bottom: 15px;
+}
+
+.job-title {
+  font-size: 16px;
+  color: #333;
+  font-weight: bold;
+}
+
+.job-date {
+  font-size: 14px;
+  color: #777;
+}
+
+.job-desc {
+  font-size: 14px;
+  color: #555;
+}
+
+.info-box {
+  background-color: #f0f8ff;  
+  border-radius: 12px;       
+  padding: 12px 16px;      
+  margin-bottom: 15px;       
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1); 
+  font-size: 14px;
+  color: #333;
+  line-height: 1.6;
+}
